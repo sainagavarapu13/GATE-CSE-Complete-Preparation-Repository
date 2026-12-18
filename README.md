@@ -4,7 +4,7 @@
 
 ---
 
-## 🎯 Vision of This Repository
+## 🎯 Vision of This Repository 
 
 This repository is designed to provide a **systematic, disciplined, and high-scoring approach** to GATE CSE preparation.
 
