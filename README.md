@@ -1,4 +1,4 @@
-# 🚀 GATE CSE Complete Preparation Repository
+# 🚀 GATE CSE Complete Preparation Repository 
 
 > A structured, exam-oriented, and PYQ-focused preparation framework for GATE Computer Science & Engineering.
 
